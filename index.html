@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gifted Fashion City | Premium Nigerian &amp; English Wear</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;family=Poppins:wght@300;400;500&amp;family=Material+Icons&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#C9A227", // Gold
+                        accent: "#FF6A00",  // Orange
+                        "background-light": "#FDFDFD",
+                        "background-dark": "#0A0A0A",
+                        "surface-dark": "#161616",
+                    },
+                    fontFamily: {
+                        display: ["Montserrat", "sans-serif"],
+                        body: ["Poppins", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+<style>
+        body { font-family: 'Poppins', sans-serif; }
+        h1, h2, h3, .nav-link { font-family: 'Montserrat', sans-serif; }
+        .gold-gradient {
+            background: linear-gradient(135deg, #C9A227 0%, #E8C55F 50%, #B38E1B 100%);
+        }
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #C9A227 0%, #E8C55F 50%, #B38E1B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-pattern {
+            background-image: radial-gradient(circle at 2px 2px, rgba(201, 162, 39, 0.1) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeLeft {
+            from { opacity: 0; transform: translateX(40px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes fadeRight {
+            from { opacity: 0; transform: translateX(-40px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        .animate-fade-in { animation: fadeIn 0.8s ease-out; }
+        .animate-on-scroll { opacity: 0; }
+        .animate-on-scroll.animated { animation-fill-mode: forwards; }
+        .animate-on-scroll[data-animation="fade-up"].animated { animation: fadeUp 0.8s ease-out forwards; }
+        .animate-on-scroll[data-animation="fade-left"].animated { animation: fadeLeft 0.8s ease-out forwards; }
+        .animate-on-scroll[data-animation="fade-right"].animated { animation: fadeRight 0.8s ease-out forwards; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-100 transition-colors duration-300">
+<nav class="fixed w-full z-50 bg-white/80 dark:bg-black/80 backdrop-blur-md border-b border-gray-200 dark:border-white/10 animate-fade-in">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="flex items-center justify-between h-20">
+<div class="flex items-center gap-2">
+<span class="text-2xl font-extrabold tracking-tighter text-slate-900 dark:text-white">GIFTED <span class="text-primary">FASHION</span></span>
+</div>
+<div class="hidden md:flex items-center space-x-10">
+<a class="nav-link text-sm font-semibold hover:text-primary transition-colors uppercase tracking-widest" href="#">Home</a>
+<a class="nav-link text-sm font-semibold hover:text-primary transition-colors uppercase tracking-widest" href="#services">Services</a>
+<a class="nav-link text-sm font-semibold hover:text-primary transition-colors uppercase tracking-widest" href="#about">About Us</a>
+<a class="nav-link text-sm font-semibold hover:text-primary transition-colors uppercase tracking-widest" href="#booking">Book Now</a>
+<a class="nav-link text-sm font-semibold hover:text-primary transition-colors uppercase tracking-widest" href="#contact">Contact</a>
+<button class="bg-primary hover:bg-opacity-90 text-white px-6 py-2 rounded-full text-sm font-bold transition-all transform hover:scale-105 shadow-lg shadow-primary/20" onclick="window.location.href='#booking'">
+                        SHOP NOW
+                    </button>
+</div>
+<div class="md:hidden flex items-center">
+<span class="material-icons cursor-pointer" id="menuBtn">menu</span>
+</div>
+</div>
+</div>
+<div class="md:hidden hidden bg-white/95 dark:bg-black/95 backdrop-blur-md border-t border-gray-200 dark:border-white/10" id="mobileMenu">
+<div class="px-6 py-4 space-y-4">
+<a class="block nav-link text-sm font-semibold hover:text-primary transition-colors uppercase tracking-widest" href="#">Home</a>
+<a class="block nav-link text-sm font-semibold hover:text-primary transition-colors uppercase tracking-widest" href="#services">Services</a>
+<a class="block nav-link text-sm font-semibold hover:text-primary transition-colors uppercase tracking-widest" href="#about">About Us</a>
+<a class="block nav-link text-sm font-semibold hover:text-primary transition-colors uppercase tracking-widest" href="#booking">Book Now</a>
+<a class="block nav-link text-sm font-semibold hover:text-primary transition-colors uppercase tracking-widest" href="#contact">Contact</a>
+<button class="w-full bg-primary hover:bg-opacity-90 text-white px-6 py-2 rounded-full text-sm font-bold transition-all transform hover:scale-105 shadow-lg shadow-primary/20" onclick="window.location.href='#booking'">
+                        SHOP NOW
+                    </button>
+</div>
+</div>
+</nav>
+<header class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-black hero-pattern">
+<div class="absolute top-20 -right-20 w-96 h-96 bg-primary/20 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-20 -left-20 w-96 h-96 bg-accent/10 blur-[120px] rounded-full"></div>
+<div class="max-w-7xl mx-auto px-6 lg:px-12 grid lg:grid-cols-2 gap-12 items-center relative z-10">
+<div class="text-center lg:text-left animate-on-scroll" data-animation="fade-up">
+<p class="text-primary font-semibold tracking-widest mb-4 uppercase text-sm">Luxury Fashion House</p>
+<h1 class="text-4xl sm:text-5xl lg:text-7xl font-extrabold text-white leading-tight mb-6">
+                    ONE STORE.<br/>
+<span class="text-gold-gradient">ENDLESS OPTIONS.</span>
+</h1>
+<p class="text-gray-400 text-base sm:text-lg mb-10 max-w-xl mx-auto lg:mx-0">
+                    Specializing in premium English suits and bespoke Nigerian traditional attire. We blend heritage with modern sophistication for the distinguished gentleman.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+<a class="bg-accent hover:bg-opacity-90 text-white px-10 py-4 rounded-lg font-bold transition-all shadow-xl shadow-accent/20 flex items-center justify-center gap-2" href="#booking">
+                        SHOP NOW <span class="material-icons text-sm">shopping_bag</span>
+</a>
+<a class="border-2 border-primary/50 text-white hover:bg-primary/10 px-10 py-4 rounded-lg font-bold transition-all flex items-center justify-center gap-2" href="#contact">
+                        CONTACT US <span class="material-icons text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="relative group hidden lg:block animate-on-scroll" data-animation="fade-left">
+<div class="relative flex justify-center items-end h-[650px]">
+<img alt="Mannequin in Brown Senator Wear" class="absolute -left-10 bottom-0 h-4/5 object-cover rounded-t-full shadow-2xl border-4 border-white/10 grayscale-[0.5]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCTXHUpaX6mXF0ibfZ7DfOOeE-4_wIX7M4YhljBosK_NyxeSoljR9BnGpwixXIpdQfseXdAFnPJbaPAwPrhpfcfv0LJPeyasOP1hVzI8d1mp4EV4sgZkqiO2anjjVSeD6k6w8v7mEplZJSBwUh4Jja-zw-UbKocxlkSMC-aAJ084X61lTKeEHK4yWFK7s3pyxIQkbuINVgwv8JwTrcwELkIAmMaVooPm05EhSPnfCX3LdqDae6GgMlG7iz2L4Q5ucoP5qB_8SIqA"/>
+<img alt="Mannequin in Green Striped Agbada" class="absolute -right-10 bottom-0 h-4/5 object-cover rounded-t-full shadow-2xl border-4 border-white/10 grayscale-[0.5]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2blzSgZkWGEZFpSP9fFyizO_XyFC2NY7wAq9W1ioUdU2BpSCv3uKC2FwJ6PbTN47tQmt6p_DEz-44-lL2XMfu4laP0cnLrAigzOT959ZtgcLNBs9I9sMGFVv92PNBkr0iGsJyhIq5v8oN_Wl_JZEQV-c7opEpBtaMKznYZl1i1CNq8ShmRTipxViBjYRhWqiTrNWI1xnkryH3sYhk1zt3JQv03TC-QuaX0-B48A241AZJ7O4J7GAalxoCeIpEo_hk0gomDYyRYg"/>
+<img alt="Mannequin in Grey Agbada" class="relative z-10 h-full object-cover rounded-t-full shadow-2xl border-4 border-primary/30" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfDa-re5On4vD8Vs-RtF2wTJyDm1fdvClZHi--LRQ8JNYFE_LUVQsvm4o4S5DOxy4rItUxL5Z6j2tvQd2-eGIMCJNebdEuWH_3rDc87d5Rgkl73JfuhPYRMVbsIo1LvHtov3o1aTdEiwOhg_9IDRUocYBZDKe-ZbOhr5WLWDHhMGmnDRc64GNtVEMerDR9U1cTWIXW1xYJPjx3A-klQJm_4DgeYvlOJIEnZ0B6QF9Lfov_8O5bEeVJbhBNjZ4YzCJIV-SMd4OAuw"/>
+</div>
+</div>
+<div class="relative lg:hidden animate-on-scroll" data-animation="fade-up">
+<img alt="Mannequin in Grey Agbada" class="w-full max-w-sm mx-auto h-[400px] object-cover rounded-2xl shadow-2xl border-4 border-primary/30" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfDa-re5On4vD8Vs-RtF2wTJyDm1fdvClZHi--LRQ8JNYFE_LUVQsvm4o4S5DOxy4rItUxL5Z6j2tvQd2-eGIMCJNebdEuWH_3rDc87d5Rgkl73JfuhPYRMVbsIo1LvHtov3o1aTdEiwOhg_9IDRUocYBZDKe-ZbOhr5WLWDHhMGmnDRc64GNtVEMerDR9U1cTWIXW1xYJPjx3A-klQJm_4DgeYvlOJIEnZ0B6QF9Lfov_8O5bEeVJbhBNjZ4YzCJIV-SMd4OAuw"/>
+</div>
+</div>
+</header>
+<section class="py-20 bg-surface-dark border-y border-white/5">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+<div class="text-center">
+<div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+<span class="material-icons text-primary text-3xl">verified</span>
+</div>
+<h4 class="text-white font-bold mb-2">Premium Quality</h4>
+<p class="text-gray-500 text-sm">Finest fabrics sourced globally</p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+<span class="material-icons text-primary text-3xl">content_cut</span>
+</div>
+<h4 class="text-white font-bold mb-2">Expert Tailoring</h4>
+<p class="text-gray-500 text-sm">Precision in every single stitch</p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+<span class="material-icons text-primary text-3xl">design_services</span>
+</div>
+<h4 class="text-white font-bold mb-2">Custom Orders</h4>
+<p class="text-gray-500 text-sm">Designed specifically for you</p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+<span class="material-icons text-primary text-3xl">local_shipping</span>
+</div>
+<h4 class="text-white font-bold mb-2">Nationwide Delivery</h4>
+<p class="text-gray-500 text-sm">Swift delivery to your doorstep</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-background-light dark:bg-background-dark" id="services">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="text-center mb-16 animate-on-scroll" data-animation="fade-up">
+<span class="text-primary font-bold uppercase tracking-widest text-sm">— Our Services —</span>
+<h2 class="text-3xl sm:text-4xl font-extrabold mt-4 dark:text-white">Expertly Crafted Attire</h2>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group relative overflow-hidden rounded-2xl bg-white dark:bg-surface-dark border border-gray-100 dark:border-white/5 transition-all hover:border-primary/50">
+<div class="h-80 overflow-hidden">
+<img alt="English Suits" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAx-AazJHE3XGkg1ARgpOu2fvs03f9kQGdKgK6A6ajEm9YzvSklUaP8Z6JVMTZu9oCPzdd_M3a5Dgm1bxC3T8NDwoFaEXB4lj7LDJbWjmSz4NCSNAMIOUcsdaKMjeiV5jS_5NRB0Df5v5nM6Zyg6ZiPj0SgQVUv6BdqTRisuW-l1z4nxHC28yfAzrN3PlQ6DHtyPZE6Pm8rsLA8e_Pa-buQ_mvV-1zLkbQVt_aBmtOtqUtEADYm4HAfFxQu2L-CgumIz_uIPMQ06g"/>
+</div>
+<div class="p-8">
+<h3 class="text-xl font-bold mb-3 dark:text-white">English Suits</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-6">Contemporary &amp; Classic cuts for the modern boardroom.</p>
+<a class="inline-flex items-center text-primary font-bold text-sm uppercase tracking-widest group-hover:gap-2 transition-all" href="#">
+                            Learn More <span class="material-icons text-base ml-1">chevron_right</span>
+</a>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-2xl bg-white dark:bg-surface-dark border border-gray-100 dark:border-white/5 transition-all hover:border-primary/50">
+<div class="h-80 overflow-hidden">
+<img alt="Native Wears" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://i.pinimg.com/originals/18/a8/32/18a8321bd89b5b73fcc4f764efba4f01.jpg"/>
+</div>
+<div class="p-8">
+<h3 class="text-xl font-bold mb-3 dark:text-white">Native Wears</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-6">Authentic traditional styles with a premium modern twist.</p>
+<a class="inline-flex items-center text-primary font-bold text-sm uppercase tracking-widest group-hover:gap-2 transition-all" href="#">
+                            Learn More <span class="material-icons text-base ml-1">chevron_right</span>
+</a>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-2xl bg-white dark:bg-surface-dark border border-gray-100 dark:border-white/5 transition-all hover:border-primary/50">
+<div class="h-80 overflow-hidden">
+<img alt="Kaftans" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8yjpT8tt6ASE1vZGjKakXJJJKDk72r7SUq7supg9PTLqhJNeIamB2fWsGrdOzrsJmR5dDiGOIam1gojCeJym1ZXHBKg-6XsHPacZE_GiRV4oyoLG2_PGMjvtF-_QWOGyd2coysPAW1_5kDaOjjN5N-4pAT95eJuXkjVAhe4e70E5k-QzfXQw7VyXdaXrVydzvqciRiRDUvuyj3ze1aKA4RDDYVus_Vg0n5jnCpo6mfeRJIq5FlWZnDcz2T1MxPnM2KTaix8AHCA"/>
+</div>
+<div class="p-8">
+<h3 class="text-xl font-bold mb-3 dark:text-white">Kaftans</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-6">Elegance meets comfort in our signature kaftan designs.</p>
+<a class="inline-flex items-center text-primary font-bold text-sm uppercase tracking-widest group-hover:gap-2 transition-all" href="#">
+                            Learn More <span class="material-icons text-base ml-1">chevron_right</span>
+</a>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-2xl bg-white dark:bg-surface-dark border border-gray-100 dark:border-white/5 transition-all hover:border-primary/50">
+<div class="h-80 overflow-hidden">
+<img alt="Senators" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://i.pinimg.com/originals/40/de/cf/40decfc718a899bcd6eeeec3c23db0b5.jpg"/>
+</div>
+<div class="p-8">
+<h3 class="text-xl font-bold mb-3 dark:text-white">Senators</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-6">Regal senator styles for high-profile engagements.</p>
+<a class="inline-flex items-center text-primary font-bold text-sm uppercase tracking-widest group-hover:gap-2 transition-all" href="#">
+                            Learn More <span class="material-icons text-base ml-1">chevron_right</span>
+</a>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-2xl bg-white dark:bg-surface-dark border border-gray-100 dark:border-white/5 transition-all hover:border-primary/50">
+<div class="h-80 overflow-hidden">
+<img alt="Agbadas" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://www.stitchmeister.com/wp-content/uploads/2023/07/93BCA7C0-4A9B-4DF2-9AFE-94E956E8636A.jpg"/>
+</div>
+<div class="p-8">
+<h3 class="text-xl font-bold mb-3 dark:text-white">Agbadas</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-6">Statement-making pieces for weddings and festivals.</p>
+<a class="inline-flex items-center text-primary font-bold text-sm uppercase tracking-widest group-hover:gap-2 transition-all" href="#">
+                            Learn More <span class="material-icons text-base ml-1">chevron_right</span>
+</a>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-2xl bg-white dark:bg-surface-dark border border-gray-100 dark:border-white/5 transition-all hover:border-primary/50">
+<div class="h-80 overflow-hidden">
+<img alt="Luxury Fabrics" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://luxuryfabrics.com/media/mgs/fbuilder/images/w/e/website_homepage_middle_category_image_contract.jpg"/>
+</div>
+<div class="p-8">
+<h3 class="text-xl font-bold mb-3 dark:text-white">Luxury Fabrics</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-6">Sourcing the rarest wools, cottons, and traditional materials.</p>
+<a class="inline-flex items-center text-primary font-bold text-sm uppercase tracking-widest group-hover:gap-2 transition-all" href="#">
+                            Learn More <span class="material-icons text-base ml-1">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-white dark:bg-black overflow-hidden" id="about">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 grid lg:grid-cols-2 gap-20 items-center">
+<div class="relative animate-on-scroll" data-animation="fade-right">
+<div class="relative z-10 rounded-2xl overflow-hidden shadow-2xl border-4 border-white dark:border-white/10">
+<img alt="Tailoring Workshop" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaOxbF4z0gxOeJTrVwHE8CJsCxTUMuq15qcCawVHT_Zc-RerPD87ukPAVjYeGk2Ic5d2GI0CW0kFTiY8bZnK-0YTbyBFrq_j5dbLFQFaLFPmOiHyDiel3szzAaAmvinuKADEdU_vLT6s0aG2aoyUxhDHqnZuRfOJfzCYKvAXhGqCMy6s1_Sm2inz8h4NOIUZxirRdEAEkOWa-u0x6DnpdhsnRKCSE5j3HE9FKRE4sMspWxA6JfbAmpDGgfGZUa5mWqaycmeanBNg"/>
+</div>
+<div class="absolute -bottom-10 -right-10 w-64 h-64 bg-primary/20 -z-10 rounded-full blur-3xl"></div>
+</div>
+<div class="animate-on-scroll" data-animation="fade-left">
+<span class="text-primary font-bold uppercase tracking-widest text-sm">— Our Story —</span>
+<h2 class="text-3xl sm:text-4xl font-extrabold mt-4 mb-8 dark:text-white leading-tight">Crafting Excellence Since Our First Stitch</h2>
+<p class="text-gray-600 dark:text-gray-400 mb-10 leading-relaxed text-base sm:text-lg">
+                    Gifted Fashion City was founded on a simple principle: to provide the modern African man with attire that speaks of his success, heritage, and unique personality. Every piece that leaves our workshop is a masterpiece of precision and luxury.
+                </p>
+<div class="grid grid-cols-2 gap-10">
+<div>
+<span class="text-5xl font-extrabold text-gold-gradient block mb-2">2+</span>
+<span class="text-gray-500 dark:text-gray-400 font-semibold uppercase tracking-widest text-xs">Years Experience</span>
+</div>
+<div>
+<span class="text-5xl font-extrabold text-gold-gradient block mb-2">1K+</span>
+<span class="text-gray-500 dark:text-gray-400 font-semibold uppercase tracking-widest text-xs">Happy Clients</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-background-light dark:bg-background-dark" id="booking">
+<div class="max-w-4xl mx-auto px-6 lg:px-12">
+<div class="text-center mb-12 animate-on-scroll" data-animation="fade-up">
+<span class="text-primary font-bold uppercase tracking-widest text-sm">— Book An Appointment —</span>
+<h2 class="text-3xl sm:text-4xl font-extrabold mt-4 dark:text-white">Schedule Your Fitting</h2>
+<p class="text-gray-600 dark:text-gray-400 mt-4">Fill out the form below and we'll contact you via WhatsApp</p>
+</div>
+<div class="bg-white dark:bg-surface-dark rounded-2xl shadow-xl border border-gray-100 dark:border-white/5 p-8 animate-on-scroll" data-animation="fade-up" data-delay="200">
+<form id="bookingForm" class="space-y-6">
+<div class="grid md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-semibold mb-2 dark:text-white" for="name">Full Name</label>
+<input class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-white/10 bg-white dark:bg-black/50 dark:text-white focus:border-primary focus:outline-none" id="name" required type="text"/>
+</div>
+<div>
+<label class="block text-sm font-semibold mb-2 dark:text-white" for="phone">Phone Number</label>
+<input class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-white/10 bg-white dark:bg-black/50 dark:text-white focus:border-primary focus:outline-none" id="phone" placeholder="+234" required type="tel"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-semibold mb-2 dark:text-white" for="service">Service Type</label>
+<select class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-white/10 bg-white dark:bg-black/50 dark:text-white focus:border-primary focus:outline-none" id="service" required>
+<option value="">Select a service</option>
+<option value="English Suits">English Suits</option>
+<option value="Native Wears">Native Wears</option>
+<option value="Kaftans">Kaftans</option>
+<option value="Senators">Senators</option>
+<option value="Agbadas">Agbadas</option>
+<option value="Luxury Fabrics">Luxury Fabrics</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-semibold mb-2 dark:text-white" for="date">Preferred Date</label>
+<input class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-white/10 bg-white dark:bg-black/50 dark:text-white focus:border-primary focus:outline-none" id="date" required type="date"/>
+</div>
+<div>
+<label class="block text-sm font-semibold mb-2 dark:text-white" for="message">Additional Details</label>
+<textarea class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-white/10 bg-white dark:bg-black/50 dark:text-white focus:border-primary focus:outline-none" id="message" rows="4"></textarea>
+</div>
+<button class="w-full bg-accent hover:bg-opacity-90 text-white px-4 sm:px-8 py-3 sm:py-4 rounded-lg font-bold transition-all shadow-xl shadow-accent/20 flex items-center justify-center gap-2 text-sm sm:text-base" type="submit">
+<span class="material-icons text-lg sm:text-xl">whatsapp</span>
+                        <span>BOOK VIA WHATSAPP</span>
+                    </button>
+</form>
+</div>
+</div>
+</section>
+<footer class="bg-surface-dark pt-24 pb-12 border-t border-white/5" id="contact">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-20">
+<div class="sm:col-span-2">
+<span class="text-2xl font-extrabold tracking-tighter text-white mb-6 block">GIFTED <span class="text-primary">FASHION</span></span>
+<p class="text-gray-500 max-w-md mb-8">
+                        Fashion that fits your world. We are dedicated to the art of luxury tailoring and traditional craftsmanship.
+                    </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center text-white hover:bg-primary transition-all" href="https://www.instagram.com/giftedfashioncity" target="_blank">
+<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+</a>
+<a class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center text-white hover:bg-primary transition-all" href="https://www.facebook.com/giftedfashioncity" target="_blank">
+<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+</a>
+<a class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center text-white hover:bg-primary transition-all" href="https://www.tiktok.com/@giftedfashioncity" target="_blank">
+<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+</a>
+</div>
+</div>
+<div>
+<h5 class="text-white font-bold mb-6 uppercase tracking-widest text-sm">Contact Info</h5>
+<ul class="space-y-4 text-gray-500">
+<li class="flex items-center gap-3">
+<span class="material-icons text-primary text-sm">phone</span>
+                            +234 903 672 2637
+                        </li>
+<li class="flex items-center gap-3">
+<span class="material-icons text-primary text-sm">phone</span>
+                            +234 905 949 2552
+                        </li>
+<li class="flex items-center gap-3">
+<span class="material-icons text-primary text-sm">location_on</span>
+                            Delta State, Nigeria
+                        </li>
+</ul>
+</div>
+<div>
+<h5 class="text-white font-bold mb-6 uppercase tracking-widest text-sm">Quick Links</h5>
+<ul class="space-y-4 text-gray-500">
+<li><a class="hover:text-primary transition-colors" href="#services">Men's Suits</a></li>
+<li><a class="hover:text-primary transition-colors" href="#services">Traditional Wear</a></li>
+<li><a class="hover:text-primary transition-colors" href="#services">Accessories</a></li>
+<li><a class="hover:text-primary transition-colors" href="#booking">Fabric Sourcing</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-white/5 pt-12 flex flex-col md:flex-row justify-between items-center text-gray-600 text-sm">
+<p>© 2026 Gifted Fashion City. All rights reserved. Designed by <a class="text-primary hover:text-accent transition-colors" href="tel:+2348148416397">Grant</a></p>
+<p class="mt-4 md:mt-0">Designed for Excellence.</p>
+</div>
+</div>
+</footer>
+<div class="fixed bottom-6 right-6 sm:bottom-10 sm:right-10 z-50 group">
+<div class="relative">
+<div class="absolute inset-0 bg-accent blur-xl opacity-50 group-hover:opacity-80 transition-opacity"></div>
+<button class="relative w-16 h-16 sm:w-24 sm:h-24 bg-accent text-white rounded-full flex flex-col items-center justify-center font-bold text-center text-[9px] sm:text-[10px] uppercase shadow-2xl transform group-hover:scale-110 transition-transform cursor-pointer border-4 border-white/20" onclick="window.location.href='#booking'">
+<span class="material-icons text-base sm:text-xl mb-1">shopping_cart</span>
+                <span class="hidden sm:inline">SHOP<br/>NOW</span>
+<span class="sm:hidden">SHOP</span>
+</button>
+</div>
+</div>
+
+<div class="fixed inset-0 bg-black/50 backdrop-blur-sm z-[100] hidden items-center justify-center p-4" id="successModal">
+<div class="bg-white dark:bg-surface-dark rounded-2xl shadow-2xl max-w-md w-full p-6 sm:p-8 transform scale-95 transition-all">
+<div class="text-center">
+<div class="w-16 h-16 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center mx-auto mb-4">
+<svg class="w-8 h-8 text-green-600 dark:text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+</svg>
+</div>
+<h3 class="text-xl sm:text-2xl font-bold mb-2 dark:text-white">Booking Sent!</h3>
+<p class="text-gray-600 dark:text-gray-400 mb-6">Your appointment request has been sent via WhatsApp. We'll contact you shortly!</p>
+<button class="w-full bg-primary hover:bg-opacity-90 text-white px-6 py-3 rounded-lg font-bold transition-all" onclick="document.getElementById('successModal').classList.add('hidden'); document.getElementById('successModal').classList.remove('flex');">Close</button>
+</div>
+</div>
+</div>
+
+<script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    
+    menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+    });
+
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const name = document.getElementById('name').value;
+        const phone = document.getElementById('phone').value;
+        const service = document.getElementById('service').value;
+        const date = document.getElementById('date').value;
+        const message = document.getElementById('message').value;
+        
+        const whatsappMessage = `Hello! I'd like to book an appointment:%0A%0AName: ${name}%0APhone: ${phone}%0AService: ${service}%0APreferred Date: ${date}%0ADetails: ${message}`;
+        
+        window.open(`https://wa.me/2349036722637?text=${whatsappMessage}`, '_blank');
+        
+        document.getElementById('successModal').classList.remove('hidden');
+        document.getElementById('successModal').classList.add('flex');
+        
+        this.reset();
+    });
+
+    // Scroll animations
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const delay = entry.target.dataset.delay || 0;
+                setTimeout(() => {
+                    entry.target.classList.add('animated');
+                }, delay);
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+</script>
+
+</body></html>
